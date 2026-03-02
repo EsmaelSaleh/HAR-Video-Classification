@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+opencv-python-headless
+transformers
+torch
+pillow
+requests
+numpy
+yt-dlp
+pydantic
+httpx
